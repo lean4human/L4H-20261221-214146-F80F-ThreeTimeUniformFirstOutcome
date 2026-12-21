@@ -9,5 +9,35 @@
   "harness_revision": "1380b21ebd6fb5b4bdfead5e585487f932178f23",
   "repository": "lean4human/L4H-20261221-214146-F80F-ThreeTimeUniformFirstOutcome",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "80862f7177e778c604f5401cff0e23e727a35691abb1125ae2a1625e3e91d8da",
+      "source": {
+        "revision": "33cec820cac14ddeb550a6045386c7f20f6d6fc6",
+        "path": "README.md",
+        "sha256": "e76a984d12670313c471e96f35f1a96c528f07317ba468662cb03a87163d8267",
+        "authors": [
+          "Francesco Carli",
+          "Dario Melegari",
+          "Paolo Solinas"
+        ],
+        "locator": "Page 11, Appendix A, subsection 3, Lemma A.2",
+        "prior_credit": "Carli, Melegari and Solinas establish this result in the fixed paper. The finite Lean development independently verifies it from the stated Bloch model. The original paper credits Nath, Saha, Home and Sinha for the two-time optimization and strategy."
+      },
+      "reading": {
+        "en": {
+          "statement": "Under the qubit assumptions and A, B and D, if the intermediate NSIT violation $v$ is positive then $n_z=0$, both first-outcome probabilities equal one half, and $v=b|w\\cdot u_\\perp|/4\\le b\\sqrt{1-u_z^2}\\sqrt{1-w_z^2}/4\\le1/4$.",
+          "title": "Uniform first outcome from three NSIT constraints and a nonzero violation",
+          "value": "Subtracting the two relevant NSIT constraints after using the third gives the initial longitudinal component multiplied by the nonzero transverse contribution equal to zero. The claimed upper bound follows from the two-dimensional Cauchy inequality."
+        },
+        "zh": {
+          "statement": "在量子比特假设与 A、B、D 条件下，若中间 NSIT 违背 $v>0$，则 $n_z=0$，首个结果两个概率均为二分之一，且 $v=b|w\\cdot u_\\perp|/4\\le b\\sqrt{1-u_z^2}\\sqrt{1-w_z^2}/4\\le1/4$。",
+          "title": "三项 NSIT 约束及非零违背迫使首个结果均匀",
+          "value": "将原文给出的数学结论及其有限维模型写成精确可核验的命题。"
+        }
+      }
+    }
+  }
 }
