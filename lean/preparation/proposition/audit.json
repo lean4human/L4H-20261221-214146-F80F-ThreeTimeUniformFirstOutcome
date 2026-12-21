@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At zero deviation the longitudinal component need not vanish, so strict positivity matters.",
+      "clause": "threeTimeUniformFirstOutcome",
+      "conclusion": "Subtracting the differences forces zero longitudinal input, giving uniformity and both upper bounds.",
+      "definitions": "The maximum takes all four absolute differences as in Definition IV.1.",
+      "dependencies": "B removes the longitudinal part of the propagated transverse input. Cauchy Schwarz controls the remaining dot product.",
+      "hypotheses": "The two marginal constraints A and D and the joint constraint B all appear.",
+      "nonvacuity": "A mixed input rotated by a quarter turn gives a positive deviation.",
+      "quantifiers": "Both first signs and all experiments with a strictly positive maximum deviation are quantified.",
+      "scope_and_credit": "Lemma A.2 includes both the forced input and the size estimate on page eleven.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "ca9493ffefff1fc7a6f61b899188bb9d7614b5567ca7f097c2fb39efea0118c5",
+  "repository": "lean4human/L4H-20261221-214146-F80F-ThreeTimeUniformFirstOutcome",
+  "reviewer_operation": "site-review-tsJDe7bN7MEFkL7qWEtiOW_x_NYRRRZUOBXRR78lQWI",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The maximum takes all four absolute differences as in Definition IV.1. The two marginal constraints A and D and the joint constraint B all appear. Subtracting the differences forces zero longitudinal input, giving uniformity and both upper bounds. B removes the longitudinal part of the propagated transverse input. Cauchy Schwarz controls the remaining dot product.",
+  "source_digest": "e76a984d12670313c471e96f35f1a96c528f07317ba468662cb03a87163d8267",
+  "target_id": "proposition"
+}
